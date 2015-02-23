@@ -5,7 +5,7 @@ Here is the list of the common methods. Note that some clients may have all thes
 This method fetches the stock price from internet and returns it. `stockCode` argument must vary according to clients. For example some clients/web sites call Turkish Airlines stock "THYAO", others "THYAO.IT". Please make sure the code is valid.
 
 ```python
-from parapul impor clients
+from financialCrawler impor clients
 # fetches facebook's price
 print clients.MarketWatch.getStock("FB")
 
@@ -19,7 +19,7 @@ print clients.MarketWatch.getStock("FB")
 This method fetches the given parity from internet and returns its value. `parityCode` argument must vary according to clients.
 
 ```python
-from parapul impor clients
+from financialCrawler impor clients
 # fetches euro/usd parity
 print clients.Google.getParity("eurousd")
 
@@ -34,7 +34,7 @@ This method fetches the price of Brent oil from internet.
 (for example: http://tr.investing.com/commodities/brent-oil)
 
 ```python
-from parapul impor clients
+from financialCrawler impor clients
 # fetches euro/usd parity
 print clients.MarketWatch.getOil()
 
